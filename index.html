@@ -1,0 +1,1501 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Waqar Associates & Builders | Premium Real Estate Bahria Town Lahore</title>
+<meta name="description" content="Waqar Associates & Builders — The Real Name of Trust in Real Estate. Residential, commercial & plot investments in Bahria Town Lahore, Karachi & Rawalpindi."/>
+<meta name="keywords" content="Waqar Associates, Bahria Town Lahore real estate, property for sale Lahore, residential plots Bahria Town, commercial property Lahore"/>
+<meta name="robots" content="index, follow"/>
+<link rel="canonical" href="https://waqarassociates.com/"/>
+<meta property="og:title" content="Waqar Associates & Builders | Bahria Town Lahore"/>
+<meta property="og:description" content="Premium real estate services in Bahria Town Lahore."/>
+<meta property="og:type" content="website"/>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"RealEstateAgent","name":"Waqar Associates & Builders","telephone":"+923222888869","address":{"@type":"PostalAddress","streetAddress":"246 Tulip Ext Commercial, Bahria Town","addressLocality":"Lahore","postalCode":"54000","addressCountry":"PK"}}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+<style>
+/* ============================================
+   RESET & ROOT
+============================================ */
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{font-size:16px;scroll-behavior:smooth}
+body{background:#080808;color:#f0ead6;font-family:'Montserrat',sans-serif;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{text-decoration:none;color:inherit}
+ul{list-style:none}
+button{cursor:pointer;border:none;background:none;font-family:'Montserrat',sans-serif}
+input,select,textarea{font-family:'Montserrat',sans-serif;outline:none}
+
+:root{
+  --gold:#C9A84C;
+  --gold2:#E8C96A;
+  --gold3:#8A6F32;
+  --gold4:#F5D98B;
+  --bg:#080808;
+  --bg2:#0e0e0e;
+  --bg3:#141414;
+  --bg4:#1c1c1c;
+  --text:#f0ead6;
+  --muted:#777;
+  --border:rgba(201,168,76,0.15);
+  --grad:linear-gradient(135deg,#C9A646,#E8C96A);
+  --ff-d:'Cormorant Garamond',Georgia,serif;
+  --ff-b:'Montserrat',sans-serif;
+  --ease:cubic-bezier(.4,0,.2,1);
+}
+
+::-webkit-scrollbar{width:5px}
+::-webkit-scrollbar-track{background:var(--bg2)}
+::-webkit-scrollbar-thumb{background:var(--gold3);border-radius:3px}
+::selection{background:var(--gold);color:#000}
+
+/* ============================================
+   LOADER
+============================================ */
+#loader{
+  position:fixed;inset:0;z-index:9999;
+  background:var(--bg);
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:0;
+  transition:opacity .7s var(--ease),visibility .7s var(--ease);
+}
+#loader.out{opacity:0;visibility:hidden;pointer-events:none}
+
+#loader canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+
+.ld-inner{
+  position:relative;z-index:2;
+  display:flex;flex-direction:column;align-items:center;gap:20px;
+}
+.ld-logo{
+  width:150px;height:150px;
+  display:flex;align-items:center;justify-content:center;
+  animation:ldLogoPulse 2s ease-in-out infinite;
+}
+.ld-logo img{width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 0 24px rgba(201,168,76,.5))}
+@keyframes ldLogoPulse{
+  0%,100%{filter:drop-shadow(0 0 16px rgba(201,168,76,.3))}
+  50%{filter:drop-shadow(0 0 48px rgba(201,168,76,.9))}
+}
+.ld-name{
+  font-family:var(--ff-d);font-size:clamp(1.8rem,4vw,2.8rem);
+  font-weight:600;color:var(--gold);letter-spacing:.04em;text-align:center;
+  opacity:0;animation:ldUp .7s .5s ease forwards;
+}
+.ld-tagline{
+  font-size:.65rem;font-weight:500;letter-spacing:.45em;
+  text-transform:uppercase;color:var(--gold3);text-align:center;
+  opacity:0;animation:ldUp .7s .8s ease forwards;
+}
+.ld-bar-wrap{
+  width:180px;height:2px;background:rgba(201,168,76,.1);border-radius:2px;overflow:hidden;
+  opacity:0;animation:ldUp .5s 1s ease forwards;
+}
+.ld-bar{height:100%;width:0;background:var(--grad);box-shadow:0 0 8px var(--gold)}
+@keyframes ldUp{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+
+/* ============================================
+   NAV
+============================================ */
+#nav{
+  position:fixed;top:0;left:0;right:0;z-index:1000;
+  transition:background .3s var(--ease),border-color .3s var(--ease);
+  border-bottom:1px solid transparent;
+}
+#nav.scrolled{
+  background:rgba(8,8,8,.96);
+  border-bottom-color:var(--border);
+  backdrop-filter:blur(14px);
+}
+.nav-wrap{
+  max-width:1380px;margin:0 auto;padding:0 32px;
+  height:72px;display:flex;align-items:center;justify-content:space-between;
+}
+.nav-logo img{height:48px;width:auto;filter:drop-shadow(0 0 8px rgba(201,168,76,.2))}
+.nav-links{display:flex;align-items:center;gap:4px}
+.nav-links a{
+  font-size:.72rem;font-weight:500;letter-spacing:.13em;text-transform:uppercase;
+  color:rgba(240,234,214,.75);padding:8px 12px;
+  position:relative;transition:color .25s;
+}
+.nav-links a::after{
+  content:'';position:absolute;bottom:4px;left:12px;right:12px;
+  height:1px;background:var(--gold);
+  transform:scaleX(0);transform-origin:center;transition:transform .25s var(--ease);
+}
+.nav-links a:hover{color:var(--gold)}
+.nav-links a:hover::after{transform:scaleX(1)}
+.nav-btn{
+  font-size:.68rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;
+  border:1px solid var(--gold3);color:var(--gold);padding:9px 20px;
+  transition:all .25s var(--ease);
+}
+.nav-btn:hover{background:var(--gold);color:#000;border-color:var(--gold)}
+.nav-hamburger{
+  display:none;flex-direction:column;gap:5px;padding:4px;
+}
+.nav-hamburger span{
+  display:block;width:24px;height:2px;background:var(--gold);
+  border-radius:2px;transition:.3s var(--ease);
+}
+.nav-hamburger.open span:nth-child(1){transform:rotate(45deg) translate(5px,5px)}
+.nav-hamburger.open span:nth-child(2){opacity:0}
+.nav-hamburger.open span:nth-child(3){transform:rotate(-45deg) translate(5px,-5px)}
+.nav-mobile{
+  display:none;position:absolute;top:100%;left:0;right:0;
+  background:rgba(8,8,8,.98);border-top:1px solid var(--border);
+  padding:16px 32px 24px;flex-direction:column;gap:0;
+}
+.nav-mobile.open{display:flex}
+.nav-mobile a{
+  font-size:.78rem;font-weight:500;letter-spacing:.12em;text-transform:uppercase;
+  color:rgba(240,234,214,.7);padding:12px 0;
+  border-bottom:1px solid rgba(255,255,255,.04);transition:color .2s;
+}
+.nav-mobile a:hover{color:var(--gold)}
+.nav-mobile a:last-child{border:none}
+
+/* ============================================
+   HERO
+============================================ */
+#hero{
+  min-height:100vh;
+  display:flex;align-items:center;
+  position:relative;overflow:hidden;
+  padding:120px 32px 80px;
+}
+.hero-bg{
+  position:absolute;inset:0;
+  background:
+    radial-gradient(ellipse 70% 55% at 65% 38%, rgba(201,168,76,.07) 0%, transparent 65%),
+    radial-gradient(ellipse 45% 45% at 18% 72%, rgba(201,168,76,.04) 0%, transparent 55%),
+    linear-gradient(160deg,#080808 0%,#0c0900 55%,#080808 100%);
+}
+.hero-grid-pattern{
+  position:absolute;inset:0;
+  background-image:
+    linear-gradient(rgba(201,168,76,.03) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(201,168,76,.03) 1px,transparent 1px);
+  background-size:60px 60px;
+}
+.hero-particles{position:absolute;inset:0;pointer-events:none}
+
+.hero-inner{
+  position:relative;z-index:2;
+  max-width:1380px;margin:0 auto;width:100%;
+}
+.hero-eyebrow{
+  font-size:.68rem;font-weight:600;letter-spacing:.45em;
+  text-transform:uppercase;color:var(--gold);
+  display:flex;align-items:center;gap:12px;margin-bottom:28px;
+}
+.hero-eyebrow::before{
+  content:'';display:block;width:32px;height:1px;background:var(--gold);
+}
+.hero-h1{
+  font-family:var(--ff-d);
+  font-size:clamp(3.2rem,7.5vw,7rem);
+  font-weight:700;line-height:1.02;
+  color:var(--text);margin-bottom:28px;
+}
+.hero-h1 .g{color:var(--gold)}
+.hero-sub{
+  font-size:1rem;font-weight:300;line-height:1.8;
+  color:rgba(240,234,214,.55);
+  max-width:520px;margin-bottom:44px;
+}
+.hero-btns{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:64px}
+
+.btn-g{
+  display:inline-flex;align-items:center;gap:8px;
+  background:var(--grad);color:#000;
+  font-size:.72rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;
+  padding:15px 32px;transition:.3s var(--ease);
+  clip-path:polygon(0 0,calc(100% - 10px) 0,100% 10px,100% 100%,10px 100%,0 calc(100% - 10px));
+  position:relative;overflow:hidden;
+}
+.btn-g::before{
+  content:'';position:absolute;inset:0;
+  background:linear-gradient(135deg,#E8C96A,#F5D98B);
+  opacity:0;transition:opacity .3s;
+}
+.btn-g:hover::before{opacity:1}
+.btn-g:hover{transform:translateY(-2px);box-shadow:0 10px 32px rgba(201,168,76,.35)}
+.btn-g span{position:relative;z-index:1}
+
+.btn-o{
+  display:inline-flex;align-items:center;gap:8px;
+  border:1px solid var(--gold3);color:var(--gold);
+  font-size:.72rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;
+  padding:15px 32px;background:transparent;transition:.3s var(--ease);
+}
+.btn-o:hover{background:rgba(201,168,76,.08);border-color:var(--gold)}
+
+.hero-stats{
+  display:flex;align-items:center;gap:0;
+  border:1px solid var(--border);
+  background:rgba(255,255,255,.02);
+  backdrop-filter:blur(8px);
+  width:fit-content;
+}
+.hs{
+  padding:20px 36px;text-align:center;
+}
+.hs:not(:last-child){border-right:1px solid var(--border)}
+.hs-num{
+  font-family:var(--ff-d);font-size:2.4rem;font-weight:700;
+  color:var(--gold);line-height:1;display:block;
+}
+.hs-label{
+  font-size:.62rem;font-weight:500;letter-spacing:.2em;
+  text-transform:uppercase;color:var(--muted);
+  display:block;margin-top:6px;
+}
+
+.hero-scroll{
+  position:absolute;bottom:36px;left:50%;transform:translateX(-50%);
+  display:flex;flex-direction:column;align-items:center;gap:8px;
+  opacity:.4;z-index:2;
+}
+.hero-scroll span{font-size:.6rem;letter-spacing:.32em;text-transform:uppercase}
+.scroll-bar{
+  width:1px;height:48px;
+  background:linear-gradient(to bottom,var(--gold),transparent);
+  animation:scrollPulse 1.8s ease-in-out infinite;
+}
+@keyframes scrollPulse{0%,100%{opacity:.3;transform:scaleY(.6)}50%{opacity:1;transform:scaleY(1)}}
+
+/* ============================================
+   MARQUEE
+============================================ */
+.marquee{
+  background:var(--grad);padding:13px 0;overflow:hidden;
+}
+.marquee-track{
+  display:flex;align-items:center;gap:20px;
+  white-space:nowrap;width:max-content;
+  animation:marquee 30s linear infinite;
+}
+.marquee-track span{
+  font-size:.65rem;font-weight:700;letter-spacing:.22em;
+  text-transform:uppercase;color:#000;
+}
+.marquee-track .d{font-size:.4rem;color:rgba(0,0,0,.3)}
+@keyframes marquee{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
+
+/* ============================================
+   SECTION BASE
+============================================ */
+.sec{padding:100px 32px}
+.sec-alt{
+  padding:100px 32px;
+  background:linear-gradient(180deg,#0e0e0e 0%,#0c0a00 50%,#0e0e0e 100%);
+}
+.wrap{max-width:1280px;margin:0 auto}
+.sec-head{text-align:center;margin-bottom:60px}
+.sec-eye{
+  font-size:.65rem;font-weight:600;letter-spacing:.45em;
+  text-transform:uppercase;color:var(--gold);
+  display:block;margin-bottom:14px;
+}
+.sec-title{
+  font-family:var(--ff-d);
+  font-size:clamp(1.9rem,4.5vw,3.4rem);
+  font-weight:700;color:var(--text);line-height:1.1;
+  margin-bottom:16px;
+}
+.sec-title .g{color:var(--gold)}
+.sec-desc{
+  font-size:.9rem;color:var(--muted);
+  max-width:520px;margin:0 auto;line-height:1.75;
+}
+
+/* Reveal */
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .65s var(--ease),transform .65s var(--ease)}
+.reveal.on{opacity:1;transform:none}
+
+/* ============================================
+   FILTER BAR
+============================================ */
+.filter-bar{
+  display:flex;gap:10px;flex-wrap:wrap;
+  align-items:center;justify-content:center;
+  margin-bottom:48px;
+}
+.f-btn{
+  font-size:.68rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--muted);border:1px solid rgba(255,255,255,.07);
+  padding:9px 22px;border-radius:2px;transition:.25s var(--ease);
+}
+.f-btn:hover,.f-btn.active{
+  background:var(--gold);color:#000;border-color:var(--gold);
+  box-shadow:0 4px 20px rgba(201,168,76,.25);
+}
+
+/* ============================================
+   PROPERTY GRID
+============================================ */
+.prop-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fill,minmax(340px,1fr));
+  gap:24px;
+  margin-bottom:48px;
+}
+.prop-card{
+  background:var(--bg3);
+  border:1px solid var(--border);
+  border-radius:4px;
+  overflow:hidden;
+  transition:transform .35s var(--ease),box-shadow .35s var(--ease),border-color .35s var(--ease);
+  transform-style:preserve-3d;
+  cursor:pointer;
+}
+.prop-card:hover{
+  transform:translateY(-8px) rotateX(1.5deg);
+  border-color:var(--gold3);
+  box-shadow:0 24px 64px rgba(0,0,0,.5),0 0 0 1px rgba(201,168,76,.15),0 0 40px rgba(201,168,76,.08);
+}
+.prop-img{
+  height:230px;position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#111,#1a1400);
+}
+.prop-img img{width:100%;height:100%;object-fit:cover;transition:transform .5s var(--ease)}
+.prop-card:hover .prop-img img{transform:scale(1.06)}
+.prop-img-ph{
+  width:100%;height:100%;
+  display:flex;align-items:center;justify-content:center;
+  background:linear-gradient(135deg,#111,#1a1400);
+}
+.prop-img-ph img{height:56px;opacity:.2}
+.prop-type-badge{
+  position:absolute;top:14px;left:14px;
+  background:var(--grad);color:#000;
+  font-size:.58rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;
+  padding:4px 10px;
+}
+.prop-status-badge{
+  position:absolute;top:14px;right:14px;
+  background:rgba(8,8,8,.82);border:1px solid var(--gold3);
+  color:var(--gold);font-size:.56rem;font-weight:700;letter-spacing:.14em;
+  text-transform:uppercase;padding:3px 8px;
+}
+.prop-status-badge.sold{border-color:#e53935;color:#e53935}
+.prop-body{padding:22px 22px 22px}
+.prop-cat{
+  font-size:.6rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;
+  color:var(--gold3);margin-bottom:8px;
+}
+.prop-name{
+  font-family:var(--ff-d);font-size:1.25rem;font-weight:600;
+  color:var(--text);line-height:1.3;margin-bottom:7px;
+}
+.prop-loc{
+  font-size:.74rem;color:var(--muted);margin-bottom:18px;
+  display:flex;align-items:center;gap:5px;
+}
+.prop-loc::before{content:'📍';font-size:.7rem}
+.prop-specs{
+  display:flex;gap:18px;flex-wrap:wrap;
+  padding-bottom:18px;border-bottom:1px solid var(--border);margin-bottom:18px;
+}
+.prop-spec strong{
+  display:block;font-size:.82rem;font-weight:600;
+  color:var(--text);margin-bottom:2px;
+}
+.prop-spec span{font-size:.64rem;color:var(--muted);text-transform:uppercase;letter-spacing:.1em}
+.prop-foot{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.prop-price{
+  font-family:var(--ff-d);font-size:1.4rem;font-weight:700;color:var(--gold);
+}
+.prop-price small{font-size:.72rem;font-weight:400;color:var(--gold3)}
+.prop-cta-btn{
+  font-size:.64rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;
+  color:#000;background:var(--grad);padding:9px 18px;
+  transition:.25s var(--ease);flex-shrink:0;
+}
+.prop-cta-btn:hover{transform:translateY(-1px);box-shadow:0 4px 18px rgba(201,168,76,.3)}
+.no-props{
+  grid-column:1/-1;text-align:center;padding:60px 20px;
+  color:var(--muted);font-size:.88rem;line-height:1.7;
+}
+.no-props a{color:var(--gold)}
+.center{text-align:center}
+
+/* ============================================
+   ABOUT
+============================================ */
+.about-grid{
+  display:grid;grid-template-columns:1fr 1fr;
+  gap:80px;align-items:center;
+}
+.about-img-side{position:relative;max-width:480px}
+.about-logo-frame{
+  border:1px solid var(--border);
+  background:radial-gradient(ellipse at center,rgba(201,168,76,.04) 0%,transparent 70%);
+  aspect-ratio:1;display:flex;align-items:center;justify-content:center;padding:48px;
+}
+.about-logo-frame img{filter:drop-shadow(0 0 32px rgba(201,168,76,.22))}
+.about-yrs{
+  position:absolute;bottom:-20px;right:-20px;
+  background:var(--grad);
+  width:110px;height:110px;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  clip-path:polygon(50% 0%,100% 25%,100% 75%,50% 100%,0% 75%,0% 25%);
+}
+.about-yrs strong{
+  font-family:var(--ff-d);font-size:1.9rem;font-weight:700;color:#000;line-height:1;
+}
+.about-yrs span{font-size:.5rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#000;text-align:center}
+.about-text-side{display:flex;flex-direction:column;gap:20px}
+.about-p{font-size:.9rem;color:rgba(240,234,214,.65);line-height:1.85}
+.about-feats{display:flex;flex-direction:column;gap:16px;margin:8px 0}
+.about-feat{display:flex;gap:14px;align-items:flex-start}
+.feat-dot{
+  width:30px;height:30px;flex-shrink:0;
+  background:rgba(201,168,76,.08);border:1px solid var(--border);
+  display:flex;align-items:center;justify-content:center;
+  font-size:.55rem;color:var(--gold);margin-top:2px;
+}
+.feat-dot::after{content:'◆'}
+.feat-text strong{font-size:.86rem;color:var(--text);display:block;margin-bottom:3px}
+.feat-text p{font-size:.76rem;color:var(--muted);line-height:1.5}
+
+/* ============================================
+   MILESTONES
+============================================ */
+.mile-grid{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:16px;
+  margin-bottom:72px;
+}
+.mile-card{
+  background:var(--bg3);border:1px solid var(--border);
+  padding:28px 22px;text-align:center;
+  transition:.3s var(--ease);position:relative;overflow:hidden;
+}
+.mile-card::before{
+  content:'';position:absolute;inset:0;
+  background:linear-gradient(135deg,transparent,rgba(201,168,76,.03));
+  opacity:0;transition:.3s;
+}
+.mile-card:hover{border-color:var(--gold3);transform:translateY(-4px)}
+.mile-card:hover::before{opacity:1}
+.mile-yr{
+  font-family:var(--ff-d);font-size:2.2rem;font-weight:700;
+  color:var(--gold);line-height:1;margin-bottom:10px;
+}
+.mile-txt{font-size:.78rem;color:var(--muted);line-height:1.55}
+
+/* ============================================
+   PORTFOLIO GRID
+============================================ */
+.port-grid{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:16px;
+}
+.port-card{
+  border:1px solid var(--border);border-radius:3px;overflow:hidden;
+  transition:.3s var(--ease);
+}
+.port-card:hover{border-color:var(--gold3);transform:translateY(-4px)}
+.port-img{
+  height:170px;position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#111,#1a1300);
+}
+.port-overlay{
+  position:absolute;inset:0;background:rgba(0,0,0,.55);
+  display:flex;align-items:flex-end;padding:14px;
+  opacity:0;transition:.3s;
+}
+.port-card:hover .port-overlay{opacity:1}
+.port-overlay span{
+  font-family:var(--ff-d);font-size:.95rem;color:var(--gold);
+}
+.port-info{padding:14px 16px;background:var(--bg3)}
+.port-info p{font-size:.62rem;color:var(--gold3);text-transform:uppercase;letter-spacing:.12em;margin-bottom:4px}
+.port-info strong{font-size:.82rem;color:var(--text)}
+
+/* ============================================
+   AGENTS
+============================================ */
+.agents-grid{
+  display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:24px;
+}
+.agent-card{
+  background:var(--bg3);border:1px solid var(--border);
+  padding:36px 24px;text-align:center;
+  transition:.3s var(--ease);position:relative;overflow:hidden;
+}
+.agent-card::after{
+  content:'';position:absolute;bottom:0;left:0;right:0;
+  height:2px;background:var(--grad);
+  transform:scaleX(0);transition:.3s var(--ease);
+}
+.agent-card:hover{transform:translateY(-6px);border-color:var(--gold3)}
+.agent-card:hover::after{transform:scaleX(1)}
+.agent-ava{
+  width:90px;height:90px;border-radius:50%;
+  border:2px solid var(--gold3);
+  margin:0 auto 20px;
+  background:linear-gradient(135deg,#1a1400,#261c00);
+  display:flex;align-items:center;justify-content:center;
+  font-family:var(--ff-d);font-size:1.8rem;color:var(--gold);
+  overflow:hidden;
+}
+.agent-ava img{width:100%;height:100%;object-fit:cover;border-radius:50%}
+.agent-name{
+  font-family:var(--ff-d);font-size:1.2rem;font-weight:600;
+  color:var(--text);margin-bottom:4px;
+}
+.agent-role{
+  font-size:.62rem;font-weight:700;letter-spacing:.22em;
+  text-transform:uppercase;color:var(--gold);margin-bottom:14px;
+}
+.agent-bio{font-size:.78rem;color:var(--muted);line-height:1.65;margin-bottom:20px}
+.agent-wa{
+  display:inline-flex;align-items:center;gap:6px;
+  background:#25D366;color:#fff;
+  font-size:.64rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;
+  padding:8px 18px;transition:.25s;
+}
+.agent-wa:hover{background:#1eba5a;transform:translateY(-1px)}
+
+/* ============================================
+   BLOG
+============================================ */
+.blog-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.blog-card{
+  background:var(--bg3);border:1px solid var(--border);
+  overflow:hidden;transition:.3s var(--ease);
+}
+.blog-card:hover{border-color:var(--gold3);transform:translateY(-4px)}
+.blog-body{padding:24px}
+.blog-cat{
+  font-size:.58rem;font-weight:700;letter-spacing:.25em;
+  text-transform:uppercase;color:var(--gold);margin-bottom:10px;
+}
+.blog-card h3{
+  font-family:var(--ff-d);font-size:1.15rem;font-weight:600;
+  color:var(--text);line-height:1.4;margin-bottom:10px;
+}
+.blog-card p{font-size:.78rem;color:var(--muted);line-height:1.7;margin-bottom:18px}
+.blog-foot{display:flex;align-items:center;justify-content:space-between}
+.blog-date{font-size:.65rem;color:var(--gold3)}
+.blog-more{font-size:.68rem;font-weight:700;color:var(--gold);transition:color .2s}
+.blog-more:hover{color:var(--gold2)}
+
+/* ============================================
+   FAQ
+============================================ */
+.faq-list{max-width:760px;margin:0 auto}
+.faq-item{border-bottom:1px solid var(--border)}
+.faq-q{
+  width:100%;display:flex;align-items:center;justify-content:space-between;
+  background:none;border:none;color:var(--text);
+  font-size:.9rem;font-weight:500;
+  padding:22px 0;text-align:left;gap:16px;
+  transition:color .25s;
+}
+.faq-q:hover{color:var(--gold)}
+.faq-icon{
+  font-size:1.3rem;color:var(--gold);flex-shrink:0;
+  transition:transform .35s var(--ease);
+}
+.faq-item.open .faq-icon{transform:rotate(45deg)}
+.faq-a{
+  max-height:0;overflow:hidden;
+  transition:max-height .4s var(--ease);
+}
+.faq-a p{
+  font-size:.84rem;color:var(--muted);line-height:1.8;
+  padding-bottom:22px;
+}
+.faq-item.open .faq-a{max-height:250px}
+
+/* ============================================
+   CONTACT
+============================================ */
+.contact-grid{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:start;
+}
+.contact-form{display:flex;flex-direction:column;gap:16px}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.fld{display:flex;flex-direction:column;gap:6px}
+.fld label{
+  font-size:.62rem;font-weight:700;letter-spacing:.17em;
+  text-transform:uppercase;color:var(--gold3);
+}
+.fld input,.fld select,.fld textarea{
+  background:var(--bg3);border:1px solid var(--border);
+  color:var(--text);font-size:.85rem;padding:13px 16px;
+  border-radius:2px;transition:border-color .25s;
+  -webkit-appearance:none;appearance:none;
+}
+.fld input:focus,.fld select:focus,.fld textarea:focus{border-color:var(--gold)}
+.fld select option{background:var(--bg3);color:var(--text)}
+.fld textarea{resize:vertical;min-height:116px}
+.form-msg{font-size:.8rem;text-align:center;padding:4px}
+.form-msg.ok{color:#4CAF50}
+.form-msg.err{color:#f44336}
+
+.contact-right{display:flex;flex-direction:column;gap:20px}
+.c-info-box{
+  background:var(--bg3);border:1px solid var(--border);padding:28px;
+  display:flex;flex-direction:column;gap:20px;
+}
+.c-row{display:flex;gap:14px;align-items:flex-start}
+.c-icon{font-size:1.1rem;margin-top:2px;flex-shrink:0}
+.c-row strong{
+  font-size:.62rem;font-weight:700;letter-spacing:.15em;
+  text-transform:uppercase;color:var(--gold);display:block;margin-bottom:5px;
+}
+.c-row p,.c-row a{font-size:.86rem;color:var(--muted);text-decoration:none;line-height:1.6}
+.c-row a:hover{color:var(--gold)}
+.wa-cta{
+  display:flex;align-items:center;justify-content:center;gap:10px;
+  background:#25D366;color:#fff;
+  font-size:.72rem;font-weight:700;letter-spacing:.15em;text-transform:uppercase;
+  padding:16px;text-decoration:none;transition:.25s;border:none;cursor:pointer;
+}
+.wa-cta:hover{background:#1eba5a;transform:translateY(-2px)}
+.map-wrap{border:1px solid var(--border);overflow:hidden;border-radius:3px}
+.map-wrap iframe{
+  width:100%;height:240px;border:none;display:block;
+  filter:grayscale(.35) brightness(.8);
+}
+
+/* ============================================
+   FOOTER
+============================================ */
+footer{background:var(--bg);border-top:1px solid var(--border)}
+.footer-main{
+  max-width:1280px;margin:0 auto;padding:60px 32px;
+  display:grid;grid-template-columns:2fr 1fr 1fr 1.4fr;gap:40px;
+}
+.f-brand p{
+  font-size:.78rem;color:var(--muted);line-height:1.75;
+  max-width:260px;margin-top:16px;
+}
+.f-brand img{height:64px}
+.f-col h4{
+  font-size:.62rem;font-weight:700;letter-spacing:.28em;
+  text-transform:uppercase;color:var(--gold);margin-bottom:20px;
+}
+.f-col ul{display:flex;flex-direction:column;gap:10px}
+.f-col a{font-size:.8rem;color:var(--muted);transition:color .2s}
+.f-col a:hover{color:var(--gold)}
+.f-col p{font-size:.8rem;color:var(--muted);line-height:1.7}
+.footer-bar{
+  border-top:1px solid var(--border);
+  max-width:1280px;margin:0 auto;padding:20px 32px;
+  display:flex;align-items:center;justify-content:space-between;
+}
+.footer-bar p{font-size:.68rem;color:var(--gold3)}
+
+/* ============================================
+   FLOAT WA
+============================================ */
+.float-wa{
+  position:fixed;bottom:28px;right:28px;z-index:900;
+  background:#25D366;width:56px;height:56px;border-radius:50%;
+  display:flex;align-items:center;justify-content:center;
+  box-shadow:0 4px 20px rgba(37,211,102,.35);
+  transition:.3s var(--ease);
+  animation:waBounce 2.5s ease-in-out infinite;
+}
+.float-wa:hover{transform:scale(1.12);box-shadow:0 8px 32px rgba(37,211,102,.5)}
+@keyframes waBounce{
+  0%,100%{box-shadow:0 4px 20px rgba(37,211,102,.35)}
+  50%{box-shadow:0 4px 30px rgba(37,211,102,.65),0 0 0 8px rgba(37,211,102,.08)}
+}
+
+/* ============================================
+   ADMIN PANEL — password page style
+============================================ */
+#admin-page{display:none}
+#admin-page.active{display:block}
+.admin-wrap{
+  min-height:100vh;background:var(--bg2);
+  display:flex;flex-direction:column;
+}
+/* (Admin panel is in admin.html) */
+
+/* ============================================
+   RESPONSIVE
+============================================ */
+@media(max-width:1100px){
+  .about-grid{grid-template-columns:1fr;gap:48px}
+  .about-img-side{max-width:380px;margin:0 auto}
+  .mile-grid{grid-template-columns:repeat(2,1fr)}
+  .port-grid{grid-template-columns:repeat(2,1fr)}
+  .footer-main{grid-template-columns:1fr 1fr;gap:32px}
+}
+@media(max-width:800px){
+  .sec,.sec-alt{padding:72px 20px}
+  #hero{padding:110px 20px 72px}
+  .nav-wrap{padding:0 20px}
+  .nav-links{display:none}
+  .nav-hamburger{display:flex}
+  .hero-h1{font-size:clamp(2.4rem,8vw,3.5rem)}
+  .hero-btns{flex-direction:column;align-items:flex-start}
+  .hero-stats{flex-direction:column;width:100%}
+  .hs{width:100%;border-right:none !important;border-bottom:1px solid var(--border)}
+  .hs:last-child{border-bottom:none}
+  .prop-grid{grid-template-columns:1fr}
+  .contact-grid{grid-template-columns:1fr}
+  .blog-grid{grid-template-columns:1fr}
+  .mile-grid{grid-template-columns:1fr}
+  .port-grid{grid-template-columns:1fr}
+  .agents-grid{grid-template-columns:1fr}
+  .footer-main{grid-template-columns:1fr;gap:28px;padding:40px 20px}
+  .footer-bar{flex-direction:column;gap:8px;text-align:center;padding:16px 20px}
+  .form-row{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<!-- ==========================================
+     LOADER
+========================================== -->
+<div id="loader">
+  <canvas id="shatterCanvas"></canvas>
+  <div class="ld-inner">
+    <div class="ld-logo">
+      <img src="logo.png" alt="Waqar Associates"/>
+    </div>
+    <div class="ld-name">Waqar Associates &amp; Builders</div>
+    <div class="ld-tagline">The Real Name of Trust</div>
+    <div class="ld-bar-wrap"><div class="ld-bar" id="ldBar"></div></div>
+  </div>
+</div>
+
+<!-- ==========================================
+     NAV
+========================================== -->
+<nav id="nav">
+  <div class="nav-wrap">
+    <a href="#hero" class="nav-logo"><img src="logo.png" alt="Waqar Associates"/></a>
+    <div class="nav-links">
+      <a href="#hero">Home</a>
+      <a href="#properties">Properties</a>
+      <a href="#about">About</a>
+      <a href="#portfolio">Portfolio</a>
+      <a href="#agents">Agents</a>
+      <a href="#blog">Blog</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact" class="nav-btn">Contact</a>
+    </div>
+    <button class="nav-hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <div class="nav-mobile" id="navMobile">
+    <a href="#hero">Home</a>
+    <a href="#properties">Properties</a>
+    <a href="#about">About</a>
+    <a href="#portfolio">Portfolio</a>
+    <a href="#agents">Agents</a>
+    <a href="#blog">Blog</a>
+    <a href="#faq">FAQ</a>
+    <a href="#contact">Contact</a>
+    <a href="admin.html">Admin Panel</a>
+  </div>
+</nav>
+
+<!-- ==========================================
+     HERO
+========================================== -->
+<section id="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-grid-pattern"></div>
+  <div class="hero-particles" id="heroParticles"></div>
+  <div class="hero-inner">
+    <div class="hero-eyebrow">Bahria Town Lahore · Est. 2010</div>
+    <h1 class="hero-h1">
+      The Real Name<br/>
+      <span class="g">of Trust</span>
+    </h1>
+    <p class="hero-sub">Premium Real Estate &amp; Builder Services across Bahria Town Lahore, Karachi &amp; Rawalpindi</p>
+    <div class="hero-btns">
+      <a href="#properties" class="btn-g"><span>Explore Properties</span></a>
+      <a href="#contact" class="btn-o">Free Consultation</a>
+    </div>
+    <div class="hero-stats">
+      <div class="hs">
+        <span class="hs-num" data-target="500">0</span>
+        <span class="hs-label">Properties Sold</span>
+      </div>
+      <div class="hs">
+        <span class="hs-num" data-target="14">0</span>
+        <span class="hs-label">Years Experience</span>
+      </div>
+      <div class="hs">
+        <span class="hs-num" data-target="1200">0</span>
+        <span class="hs-label">Happy Clients</span>
+      </div>
+    </div>
+  </div>
+  <div class="hero-scroll">
+    <span>Scroll</span>
+    <div class="scroll-bar"></div>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee">
+  <div class="marquee-track">
+    <span>Residential Properties</span><span class="d">◆</span>
+    <span>Commercial Plots</span><span class="d">◆</span>
+    <span>Bahria Town Lahore</span><span class="d">◆</span>
+    <span>Premium Builder Services</span><span class="d">◆</span>
+    <span>Verified Listings</span><span class="d">◆</span>
+    <span>Trusted Since 2010</span><span class="d">◆</span>
+    <span>Residential Properties</span><span class="d">◆</span>
+    <span>Commercial Plots</span><span class="d">◆</span>
+    <span>Bahria Town Lahore</span><span class="d">◆</span>
+    <span>Premium Builder Services</span><span class="d">◆</span>
+    <span>Verified Listings</span><span class="d">◆</span>
+    <span>Trusted Since 2010</span><span class="d">◆</span>
+  </div>
+</div>
+
+<!-- ==========================================
+     PROPERTIES
+========================================== -->
+<section id="properties" class="sec">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="sec-eye">Our Listings</span>
+      <h2 class="sec-title">Premium <span class="g">Properties</span></h2>
+      <p class="sec-desc">Handpicked residential, commercial &amp; plot listings across Bahria Town and beyond</p>
+    </div>
+    <div class="filter-bar reveal">
+      <button class="f-btn active" data-filter="all">All</button>
+      <button class="f-btn" data-filter="residential">Residential</button>
+      <button class="f-btn" data-filter="commercial">Commercial</button>
+      <button class="f-btn" data-filter="plot">Plots</button>
+    </div>
+    <div class="prop-grid" id="propGrid"></div>
+    <div class="center reveal">
+      <a href="#contact" class="btn-g"><span>Request a Property</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ==========================================
+     ABOUT
+========================================== -->
+<section id="about" class="sec-alt">
+  <div class="wrap">
+    <div class="about-grid">
+      <div class="about-img-side reveal">
+        <div class="about-logo-frame">
+          <img src="logo.png" alt="Waqar Associates & Builders"/>
+        </div>
+        <div class="about-yrs">
+          <strong>14+</strong>
+          <span>Years of Trust</span>
+        </div>
+      </div>
+      <div class="about-text-side reveal">
+        <div>
+          <span class="sec-eye">Who We Are</span>
+          <h2 class="sec-title">Built on <span class="g">Trust &amp; Excellence</span></h2>
+        </div>
+        <p class="about-p">Waqar Associates &amp; Builders is Bahria Town Lahore's most trusted real estate agency. Since our founding, we have helped over 1,200 families and investors find their ideal properties — from luxury residences to high-yield commercial plots.</p>
+        <p class="about-p">With offices serving Lahore, Karachi, and Rawalpindi, we combine deep local knowledge with a professional approach that guarantees transparency, speed, and absolute client satisfaction.</p>
+        <div class="about-feats">
+          <div class="about-feat">
+            <div class="feat-dot"></div>
+            <div class="feat-text">
+              <strong>Verified Listings</strong>
+              <p>Every property is legally checked before listing</p>
+            </div>
+          </div>
+          <div class="about-feat">
+            <div class="feat-dot"></div>
+            <div class="feat-text">
+              <strong>Expert Negotiation</strong>
+              <p>We secure the best market price for you</p>
+            </div>
+          </div>
+          <div class="about-feat">
+            <div class="feat-dot"></div>
+            <div class="feat-text">
+              <strong>After-Sale Support</strong>
+              <p>Our commitment continues after the deal</p>
+            </div>
+          </div>
+        </div>
+        <a href="#contact" class="btn-g" style="width:fit-content"><span>Talk to an Expert</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==========================================
+     PORTFOLIO
+========================================== -->
+<section id="portfolio" class="sec">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="sec-eye">Our Track Record</span>
+      <h2 class="sec-title">Portfolio &amp; <span class="g">Milestones</span></h2>
+    </div>
+    <div class="mile-grid reveal">
+      <div class="mile-card"><div class="mile-yr">2010</div><div class="mile-txt">Founded in Bahria Town Lahore</div></div>
+      <div class="mile-card"><div class="mile-yr">2014</div><div class="mile-txt">Expanded to Karachi &amp; Rawalpindi</div></div>
+      <div class="mile-card"><div class="mile-yr">2018</div><div class="mile-txt">500+ Properties Sold Milestone</div></div>
+      <div class="mile-card"><div class="mile-yr">2022</div><div class="mile-txt">1,000+ Satisfied Clients</div></div>
+      <div class="mile-card"><div class="mile-yr">2024</div><div class="mile-txt">Best Agency Award — Bahria Town</div></div>
+      <div class="mile-card"><div class="mile-yr">2025</div><div class="mile-txt">Launched Premium Builder Division</div></div>
+    </div>
+    <div class="sec-head reveal" style="margin-top:72px">
+      <h3 class="sec-title" style="font-size:2rem">Sold <span class="g">Projects</span></h3>
+    </div>
+    <div class="port-grid reveal">
+      <div class="port-card">
+        <div class="port-img" style="background:linear-gradient(135deg,#111,#1e1800)">
+          <div class="port-overlay"><span>Tulip Block Villa</span></div>
+        </div>
+        <div class="port-info"><p>Residential · Bahria Town</p><strong>1 Kanal House — Sold</strong></div>
+      </div>
+      <div class="port-card">
+        <div class="port-img" style="background:linear-gradient(135deg,#0e0e0e,#1a1500)">
+          <div class="port-overlay"><span>Commercial Plaza</span></div>
+        </div>
+        <div class="port-info"><p>Commercial · Sector C</p><strong>2,400 sqft Shop — Sold</strong></div>
+      </div>
+      <div class="port-card">
+        <div class="port-img" style="background:linear-gradient(135deg,#111,#201b00)">
+          <div class="port-overlay"><span>Jasmine Block Plot</span></div>
+        </div>
+        <div class="port-info"><p>Plot · Jasmine Block</p><strong>10 Marla Plot — Sold</strong></div>
+      </div>
+      <div class="port-card">
+        <div class="port-img" style="background:linear-gradient(135deg,#121212,#1e1900)">
+          <div class="port-overlay"><span>Overseas Enclave</span></div>
+        </div>
+        <div class="port-info"><p>Residential · Overseas Block</p><strong>2 Kanal Farmhouse — Sold</strong></div>
+      </div>
+      <div class="port-card">
+        <div class="port-img" style="background:linear-gradient(135deg,#0f0f0f,#1b1600)">
+          <div class="port-overlay"><span>Golf View Apartment</span></div>
+        </div>
+        <div class="port-info"><p>Apartment · Golf City</p><strong>3-Bed Flat — Sold</strong></div>
+      </div>
+      <div class="port-card">
+        <div class="port-img" style="background:linear-gradient(135deg,#0d0d0d,#191400)">
+          <div class="port-overlay"><span>Rafi Block Corner</span></div>
+        </div>
+        <div class="port-info"><p>Commercial · Rafi Block</p><strong>Corner Plot — Sold</strong></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==========================================
+     AGENTS
+========================================== -->
+<section id="agents" class="sec-alt">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="sec-eye">Our Team</span>
+      <h2 class="sec-title">Meet the <span class="g">Experts</span></h2>
+      <p class="sec-desc">Handpicked professionals with deep knowledge of Bahria Town markets</p>
+    </div>
+    <div class="agents-grid" id="agentsGrid"></div>
+  </div>
+</section>
+
+<!-- ==========================================
+     BLOG
+========================================== -->
+<section id="blog" class="sec">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="sec-eye">Insights</span>
+      <h2 class="sec-title">Latest <span class="g">News &amp; Tips</span></h2>
+    </div>
+    <div class="blog-grid reveal">
+      <article class="blog-card">
+        <div class="blog-body">
+          <div class="blog-cat">Market Insight</div>
+          <h3>Why Bahria Town Lahore Remains Pakistan's #1 Investment Destination</h3>
+          <p>With world-class infrastructure and consistent price appreciation, Bahria Town continues to attract both local and overseas investors seeking premium returns.</p>
+          <div class="blog-foot"><span class="blog-date">Jan 2025</span><a href="#" class="blog-more">Read More →</a></div>
+        </div>
+      </article>
+      <article class="blog-card">
+        <div class="blog-body">
+          <div class="blog-cat">Buying Guide</div>
+          <h3>5 Things to Check Before Buying a Plot in Bahria Town</h3>
+          <p>From NOC verification to map approvals — our experts break down everything a first-time buyer must know before signing any real estate deal in Bahria Town.</p>
+          <div class="blog-foot"><span class="blog-date">Feb 2025</span><a href="#" class="blog-more">Read More →</a></div>
+        </div>
+      </article>
+      <article class="blog-card">
+        <div class="blog-body">
+          <div class="blog-cat">Rental Market</div>
+          <h3>Commercial vs Residential: Which Gives Better ROI in 2025?</h3>
+          <p>We analysed 300+ transactions across Bahria Town to give you a data-backed answer on where your money grows fastest in today's market.</p>
+          <div class="blog-foot"><span class="blog-date">Mar 2025</span><a href="#" class="blog-more">Read More →</a></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ==========================================
+     FAQ
+========================================== -->
+<section id="faq" class="sec-alt">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="sec-eye">FAQ</span>
+      <h2 class="sec-title">Common <span class="g">Questions</span></h2>
+    </div>
+    <div class="faq-list reveal">
+      <div class="faq-item">
+        <button class="faq-q">Are all your property listings verified? <span class="faq-icon">+</span></button>
+        <div class="faq-a"><p>Yes. Every listing is legally verified by our in-house legal team before going live. We check NOC, registry, and ownership documents for complete peace of mind.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">Do you offer instalment plans? <span class="faq-icon">+</span></button>
+        <div class="faq-a"><p>Many of our properties come with flexible instalment options. Contact our agents directly to discuss payment schedules tailored to your budget.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">Can overseas Pakistanis buy through Waqar Associates? <span class="faq-icon">+</span></button>
+        <div class="faq-a"><p>Absolutely. We have a dedicated overseas clients desk and manage the full purchase process remotely via video consultations and digital documentation.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">What areas do you cover besides Bahria Town Lahore? <span class="faq-icon">+</span></button>
+        <div class="faq-a"><p>We also operate in Bahria Town Karachi, Bahria Town Rawalpindi, and selected DHA sectors. Call us for latest availability in your preferred location.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">How do I get a free property valuation? <span class="faq-icon">+</span></button>
+        <div class="faq-a"><p>Fill in the contact form or WhatsApp us on 0322 2888869. Our team will arrange a free valuation visit within 24 hours.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==========================================
+     CONTACT
+========================================== -->
+<section id="contact" class="sec">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="sec-eye">Get In Touch</span>
+      <h2 class="sec-title">Contact <span class="g">Us</span></h2>
+      <p class="sec-desc">Let our experts guide you to your perfect property</p>
+    </div>
+    <div class="contact-grid">
+      <div class="reveal">
+        <form class="contact-form" id="leadForm">
+          <div class="form-row">
+            <div class="fld">
+              <label>Full Name *</label>
+              <input type="text" name="name" placeholder="Your full name" required/>
+            </div>
+            <div class="fld">
+              <label>Phone Number *</label>
+              <input type="tel" name="phone" placeholder="+92 3XX XXXXXXX" required/>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="fld">
+              <label>Email</label>
+              <input type="email" name="email" placeholder="your@email.com"/>
+            </div>
+            <div class="fld">
+              <label>Property Interest</label>
+              <select name="interest">
+                <option value="">Select type...</option>
+                <option>Residential</option>
+                <option>Commercial</option>
+                <option>Plot / Land</option>
+                <option>Builder Services</option>
+              </select>
+            </div>
+          </div>
+          <div class="fld">
+            <label>Message</label>
+            <textarea name="message" placeholder="Tell us what you're looking for..."></textarea>
+          </div>
+          <button type="submit" class="btn-g" style="width:100%;justify-content:center">
+            <span>Send Enquiry</span>
+          </button>
+          <div class="form-msg" id="formMsg"></div>
+        </form>
+      </div>
+      <div class="contact-right reveal">
+        <div class="c-info-box">
+          <div class="c-row">
+            <span class="c-icon">📍</span>
+            <div>
+              <strong>Office Address</strong>
+              <p>246 Tulip Ext Commercial, Bahria Town, Lahore 54000</p>
+            </div>
+          </div>
+          <div class="c-row">
+            <span class="c-icon">📞</span>
+            <div>
+              <strong>Phone / WhatsApp</strong>
+              <p><a href="tel:+923222888869">0322 2888869</a></p>
+            </div>
+          </div>
+          <div class="c-row">
+            <span class="c-icon">🕐</span>
+            <div>
+              <strong>Office Hours</strong>
+              <p>Mon–Sat: 9:00 AM – 8:00 PM</p>
+            </div>
+          </div>
+          <a href="https://wa.me/923222888869?text=Hi%20Waqar%20Associates%2C%20I%20am%20interested%20in%20a%20property." target="_blank" rel="noopener" class="wa-cta">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.127.558 4.122 1.528 5.855L.057 23.885l6.204-1.628A11.945 11.945 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.954a9.946 9.946 0 01-5.031-1.364l-.361-.214-3.741.981.998-3.648-.235-.374A9.944 9.944 0 012.046 12C2.046 6.476 6.476 2.046 12 2.046S21.954 6.476 21.954 12 17.524 21.954 12 21.954z"/></svg>
+            WhatsApp Us Now
+          </a>
+        </div>
+        <div class="map-wrap">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3402.5!2d74.1736!3d31.3656!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x391904954f56cbf7%3A0x9f5ce5e84c00d52c!2sBahria%20Town%20Lahore!5e0!3m2!1sen!2spk!4v1700000000000"
+            allowfullscreen loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Waqar Associates Office — Bahria Town Lahore">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==========================================
+     FOOTER
+========================================== -->
+<footer>
+  <div class="footer-main">
+    <div class="f-brand">
+      <img src="logo.png" alt="Waqar Associates"/>
+      <p>The Real Name of Trust in Real Estate &amp; Building at Bahria Town Lahore · Karachi · Rawalpindi</p>
+    </div>
+    <div class="f-col">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#properties">Properties</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+    <div class="f-col">
+      <h4>Property Types</h4>
+      <ul>
+        <li><a href="#properties">Residential</a></li>
+        <li><a href="#properties">Commercial</a></li>
+        <li><a href="#properties">Plots &amp; Land</a></li>
+        <li><a href="#properties">Builder Services</a></li>
+      </ul>
+    </div>
+    <div class="f-col">
+      <h4>Contact</h4>
+      <p>246 Tulip Ext Commercial<br/>Bahria Town, Lahore 54000</p>
+      <p style="margin-top:10px"><a href="tel:+923222888869" style="color:var(--gold)">0322 2888869</a></p>
+    </div>
+  </div>
+  <div class="footer-bar">
+    <p>&copy; 2025 Waqar Associates &amp; Builders. All rights reserved.</p>
+    <p>Bahria Town Lahore's Most Trusted Real Estate Agency</p>
+  </div>
+</footer>
+
+<!-- Float WA -->
+<a href="https://wa.me/923222888869?text=Hi%20Waqar%20Associates%2C%20I%20am%20interested%20in%20a%20property." class="float-wa" target="_blank" rel="noopener" aria-label="WhatsApp">
+  <svg viewBox="0 0 24 24" fill="white" width="26" height="26"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.127.558 4.122 1.528 5.855L.057 23.885l6.204-1.628A11.945 11.945 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.954a9.946 9.946 0 01-5.031-1.364l-.361-.214-3.741.981.998-3.648-.235-.374A9.944 9.944 0 012.046 12C2.046 6.476 6.476 2.046 12 2.046S21.954 6.476 21.954 12 17.524 21.954 12 21.954z"/></svg>
+</a>
+
+<script>
+/* ============================================
+   DATA
+============================================ */
+const DATA = {
+  get props()  { return JSON.parse(localStorage.getItem('wa_props')  || '[]') },
+  set props(v) { localStorage.setItem('wa_props',  JSON.stringify(v)) },
+  get agents() { return JSON.parse(localStorage.getItem('wa_agents') || '[]') },
+  set agents(v){ localStorage.setItem('wa_agents', JSON.stringify(v)) },
+  get leads()  { return JSON.parse(localStorage.getItem('wa_leads')  || '[]') },
+  set leads(v) { localStorage.setItem('wa_leads',  JSON.stringify(v)) },
+};
+
+// Seed default properties
+if (!localStorage.getItem('wa_props')) {
+  DATA.props = [
+    { id:'1', type:'residential', title:'1 Kanal Luxury House', location:'Tulip Block, Bahria Town Lahore', price:'5.5 Crore', unit:'PKR', bed:'5', bath:'6', area:'1 Kanal', status:'For Sale', img:'' },
+    { id:'2', type:'commercial',  title:'4 Marla Commercial Shop', location:'Tulip Ext Commercial, Bahria Town', price:'2.8 Crore', unit:'PKR', bed:'', bath:'', area:'4 Marla', status:'For Sale', img:'' },
+    { id:'3', type:'plot',        title:'10 Marla Residential Plot', location:'Jasmine Block, Bahria Town', price:'1.2 Crore', unit:'PKR', bed:'', bath:'', area:'10 Marla', status:'For Sale', img:'' },
+    { id:'4', type:'residential', title:'5 Marla Ready House', location:'Sector C, Bahria Town Lahore', price:'1.95 Crore', unit:'PKR', bed:'3', bath:'3', area:'5 Marla', status:'For Sale', img:'' },
+    { id:'5', type:'plot',        title:'1 Kanal Commercial Plot', location:'Main Boulevard, Bahria Town', price:'8.5 Crore', unit:'PKR', bed:'', bath:'', area:'1 Kanal', status:'For Sale', img:'' },
+    { id:'6', type:'residential', title:'Golf View Apartment', location:'Golf City, Bahria Town', price:'85 Lac', unit:'PKR', bed:'2', bath:'2', area:'1100 sqft', status:'For Rent', img:'' },
+  ];
+}
+
+// Seed default agents
+if (!localStorage.getItem('wa_agents')) {
+  DATA.agents = [
+    { id:'1', name:'Waqar Ahmad', role:'CEO & Principal Agent', bio:'Founder with 14+ years of real estate expertise in Bahria Town Lahore. Known for transparent dealings and premium client service.', phone:'923222888869', img:'' },
+    { id:'2', name:'Add Agent', role:'Admin Panel', bio:'Add unlimited agent profiles from the password-protected Admin Panel — names, roles, photos, bios, and WhatsApp numbers.', phone:'923222888869', img:'' },
+  ];
+}
+
+/* ============================================
+   LOADER
+============================================ */
+(function(){
+  const loader = document.getElementById('loader');
+  const bar    = document.getElementById('ldBar');
+  const canvas = document.getElementById('shatterCanvas');
+  const ctx    = canvas.getContext('2d');
+  canvas.width  = innerWidth;
+  canvas.height = innerHeight;
+  document.body.style.overflow = 'hidden';
+
+  // Progress bar
+  let pct = 0;
+  const fill = setInterval(() => {
+    pct += Math.random() * 5 + 1;
+    if (pct >= 100) { pct = 100; clearInterval(fill); }
+    bar.style.width = pct + '%';
+  }, 60);
+
+  // Gold dust particles
+  const pts = [];
+  function spawn(x, y) {
+    for (let i = 0; i < 8; i++) {
+      const a = Math.random() * Math.PI * 2;
+      const s = Math.random() * 5 + 2;
+      pts.push({ x, y, vx: Math.cos(a)*s, vy: Math.sin(a)*s - 2, r: Math.random()*3+1, a: 1,
+        c: `hsl(${38+Math.random()*15},80%,${52+Math.random()*28}%)` });
+    }
+  }
+  function animPts() {
+    ctx.clearRect(0, 0, canvas.width, canvas.height);
+    for (let i = pts.length-1; i >= 0; i--) {
+      const p = pts[i];
+      p.x += p.vx; p.y += p.vy; p.vy += 0.15; p.a -= 0.016;
+      if (p.a <= 0) { pts.splice(i,1); continue; }
+      ctx.save();
+      ctx.globalAlpha = p.a;
+      ctx.fillStyle = p.c;
+      ctx.shadowColor = p.c; ctx.shadowBlur = 6;
+      ctx.beginPath(); ctx.arc(p.x, p.y, p.r, 0, Math.PI*2); ctx.fill();
+      ctx.restore();
+    }
+    if (pts.length) requestAnimationFrame(animPts);
+  }
+
+  setTimeout(() => {
+    const logo = document.querySelector('.ld-logo');
+    const r = logo.getBoundingClientRect();
+    const cx = r.left + r.width/2, cy = r.top + r.height/2;
+    logo.style.transition = 'opacity .5s, transform .4s';
+    logo.style.filter = 'drop-shadow(0 0 60px rgba(201,168,76,1)) brightness(1.6)';
+    setTimeout(() => {
+      for (let i=0;i<180;i++) {
+        setTimeout(() => spawn(
+          cx + (Math.random()-.5)*r.width*.9,
+          cy + (Math.random()-.5)*r.height*.9
+        ), i*10);
+      }
+      animPts();
+      logo.style.opacity = '0'; logo.style.transform = 'scale(1.8)';
+    }, 200);
+    setTimeout(() => {
+      loader.classList.add('out');
+      document.body.style.overflow = '';
+    }, 1100);
+  }, 2600);
+})();
+
+/* ============================================
+   NAV
+============================================ */
+const nav = document.getElementById('nav');
+const hamburger = document.getElementById('hamburger');
+const navMobile = document.getElementById('navMobile');
+
+window.addEventListener('scroll', () => {
+  nav.classList.toggle('scrolled', scrollY > 50);
+}, {passive:true});
+
+hamburger.addEventListener('click', () => {
+  hamburger.classList.toggle('open');
+  navMobile.classList.toggle('open');
+});
+navMobile.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+  hamburger.classList.remove('open');
+  navMobile.classList.remove('open');
+}));
+
+// Smooth scroll
+document.querySelectorAll('a[href^="#"]').forEach(a => {
+  a.addEventListener('click', e => {
+    const t = document.querySelector(a.getAttribute('href'));
+    if (t) { e.preventDefault(); t.scrollIntoView({behavior:'smooth',block:'start'}); }
+  });
+});
+
+/* ============================================
+   REVEAL
+============================================ */
+const revObs = new IntersectionObserver(entries => {
+  entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('on'); revObs.unobserve(e.target); } });
+}, {threshold:.1, rootMargin:'0px 0px -30px 0px'});
+function observeAll() { document.querySelectorAll('.reveal:not(.on)').forEach(el => revObs.observe(el)); }
+observeAll();
+
+/* ============================================
+   COUNTERS
+============================================ */
+const cntObs = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if (!e.isIntersecting) return;
+    const el = e.target, target = +el.dataset.target;
+    let cur = 0; const step = target/60;
+    const t = setInterval(() => {
+      cur += step; if (cur >= target) { cur = target; clearInterval(t); }
+      el.textContent = Math.floor(cur).toLocaleString();
+    }, 20);
+    cntObs.unobserve(el);
+  });
+}, {threshold:.5});
+document.querySelectorAll('.hs-num').forEach(el => cntObs.observe(el));
+
+/* ============================================
+   HERO PARTICLES
+============================================ */
+(function(){
+  const c = document.getElementById('heroParticles');
+  for (let i=0;i<24;i++) {
+    const d = document.createElement('div');
+    const sz = Math.random()*2.5+.8;
+    d.style.cssText = `position:absolute;border-radius:50%;pointer-events:none;
+      width:${sz}px;height:${sz}px;
+      background:rgba(201,168,76,${Math.random()*.45+.1});
+      left:${Math.random()*100}%;top:${Math.random()*100}%;
+      animation:hpFloat ${Math.random()*10+8}s ease-in-out infinite;
+      animation-delay:${Math.random()*-12}s`;
+    c.appendChild(d);
+  }
+  const s = document.createElement('style');
+  s.textContent = '@keyframes hpFloat{0%,100%{transform:translateY(0) scale(1);opacity:.3}50%{transform:translateY(-36px) scale(1.4);opacity:.75}}';
+  document.head.appendChild(s);
+})();
+
+/* ============================================
+   RENDER PROPERTIES
+============================================ */
+const WA_NUM = '923222888869';
+function renderProps(filter = 'all') {
+  const grid = document.getElementById('propGrid');
+  const props = DATA.props.filter(p => filter === 'all' || p.type === filter);
+  if (!props.length) {
+    grid.innerHTML = `<div class="no-props"><p>No properties yet. <a href="admin.html">Add via Admin Panel →</a></p></div>`;
+    return;
+  }
+  grid.innerHTML = props.map((p, i) => `
+    <article class="prop-card reveal" data-type="${p.type}" style="animation-delay:${i*.08}s">
+      <div class="prop-img">
+        ${p.img
+          ? `<img src="${p.img}" alt="${p.title}" loading="lazy"/>`
+          : `<div class="prop-img-ph"><img src="logo.png" alt="Waqar Associates"/></div>`}
+        <div class="prop-type-badge">${p.type}</div>
+        <div class="prop-status-badge ${p.status==='Sold'?'sold':''}">${p.status}</div>
+      </div>
+      <div class="prop-body">
+        <div class="prop-cat">${p.type}</div>
+        <div class="prop-name">${p.title}</div>
+        <div class="prop-loc">${p.location}</div>
+        <div class="prop-specs">
+          ${p.area ? `<div class="prop-spec"><strong>${p.area}</strong><span>Area</span></div>` : ''}
+          ${p.bed  ? `<div class="prop-spec"><strong>${p.bed}</strong><span>Beds</span></div>` : ''}
+          ${p.bath ? `<div class="prop-spec"><strong>${p.bath}</strong><span>Baths</span></div>` : ''}
+        </div>
+        <div class="prop-foot">
+          <div class="prop-price">${p.price} <small>${p.unit}</small></div>
+          <a href="https://wa.me/${WA_NUM}?text=Interested+in:+${encodeURIComponent(p.title)}" target="_blank" rel="noopener" class="prop-cta-btn">Enquire</a>
+        </div>
+      </div>
+    </article>`).join('');
+  observeAll();
+  // 3D tilt
+  grid.querySelectorAll('.prop-card').forEach(card => {
+    card.addEventListener('mousemove', e => {
+      const r = card.getBoundingClientRect();
+      const x = ((e.clientX - r.left)/r.width  - .5) * 10;
+      const y = ((e.clientY - r.top )/r.height - .5) * -10;
+      card.style.transform = `translateY(-8px) rotateX(${y}deg) rotateY(${x}deg)`;
+    });
+    card.addEventListener('mouseleave', () => card.style.transform = '');
+  });
+}
+renderProps();
+
+// Filter buttons
+document.querySelectorAll('.f-btn').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('.f-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    renderProps(btn.dataset.filter);
+  });
+});
+
+/* ============================================
+   RENDER AGENTS
+============================================ */
+function renderAgents() {
+  const grid = document.getElementById('agentsGrid');
+  grid.innerHTML = DATA.agents.map(a => `
+    <div class="agent-card reveal">
+      <div class="agent-ava">${a.img ? `<img src="${a.img}" alt="${a.name}"/>` : a.name.charAt(0)}</div>
+      <div class="agent-name">${a.name}</div>
+      <div class="agent-role">${a.role}</div>
+      <div class="agent-bio">${a.bio}</div>
+      <a href="https://wa.me/${a.phone}" target="_blank" rel="noopener" class="agent-wa">
+        <svg viewBox="0 0 24 24" fill="currentColor" width="13" height="13"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.127.558 4.122 1.528 5.855L.057 23.885l6.204-1.628A11.945 11.945 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.954a9.946 9.946 0 01-5.031-1.364l-.361-.214-3.741.981.998-3.648-.235-.374A9.944 9.944 0 012.046 12C2.046 6.476 6.476 2.046 12 2.046S21.954 6.476 21.954 12 17.524 21.954 12 21.954z"/></svg>
+        WhatsApp
+      </a>
+    </div>`).join('');
+  observeAll();
+}
+renderAgents();
+
+/* ============================================
+   FAQ
+============================================ */
+document.querySelectorAll('.faq-q').forEach(btn => {
+  btn.addEventListener('click', () => {
+    const item = btn.closest('.faq-item');
+    const wasOpen = item.classList.contains('open');
+    document.querySelectorAll('.faq-item.open').forEach(el => el.classList.remove('open'));
+    if (!wasOpen) item.classList.add('open');
+  });
+});
+
+/* ============================================
+   CONTACT FORM
+============================================ */
+document.getElementById('leadForm').addEventListener('submit', e => {
+  e.preventDefault();
+  const data = Object.fromEntries(new FormData(e.target));
+  const leads = DATA.leads; leads.push({...data, date: new Date().toISOString()});
+  DATA.leads = leads;
+  const msg = document.getElementById('formMsg');
+  msg.textContent = '✓ Thank you! We will contact you within 24 hours.';
+  msg.className = 'form-msg ok';
+  e.target.reset();
+  setTimeout(() => { msg.textContent = ''; msg.className = 'form-msg'; }, 5000);
+});
+</script>
+</body>
+</html>
